@@ -56,6 +56,8 @@ taller2_Estructuras de control y Funciones/
 │     └─ algoritmo_5.5.py
 └─ seccion6/                    # MINI-TALLER INTEGRADOR
    └─ biblioteca.py
+
+   
 💡 Recomendación: en cada archivo algoritmo_X.Y.py define una función run() (o main()) para ejecutar el ejercicio desde consola.
 
 📌 Enunciados del Taller
